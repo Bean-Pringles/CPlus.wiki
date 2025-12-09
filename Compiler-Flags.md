@@ -1,17 +1,6 @@
-You can run the compiler through many ways. 
+Compiler Flags
 
-Navigate to setup.py and run:
-
-### Windows:
-```Windows
-python setup.py 
-```
-### Linux/MacOS
-```Linux/MacOS
-python3 setup.py
-```
-
-After this you can run the C+ compiler through the cpc command.
+You can run the C+ compiler through the cpc command.
 
 The arguments are:
 
