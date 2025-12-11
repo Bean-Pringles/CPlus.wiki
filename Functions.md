@@ -2,7 +2,7 @@ Functions are declared with the keyword "fn"
 
 There are two types, returning and non-returning.
 
-## Returning:
+## Returning
 
 Returning functions have a "-> <return var type>" at the end, so they look like:
 
@@ -16,7 +16,7 @@ These functions are compiled into an "int" function in C, looking like:
 int testFunc() {}
 ```
 
-## Non-returning:
+## Non-returning
 
 Returning functions do not have a "->" and are compiled down to "void"
 
