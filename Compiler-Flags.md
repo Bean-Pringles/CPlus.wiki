@@ -5,7 +5,7 @@ You can run the C+ compiler through the cpc command.
 The arguments are:
 
 ```Args
-cpc [filename.cplus] [Flags: -r -d -c]
+cpx [filename.cpx] [Flags: -r -d -c]
 ```
 
 ## Flags:
