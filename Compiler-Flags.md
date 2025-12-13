@@ -5,7 +5,7 @@ You can run the C+ compiler through the cpc command.
 The arguments are:
 
 ```Args
-cpx [filename.cpx] [Flags: -r -d -c]
+cpx [filename.cpx] [Flags: -r -d -c -v]
 ```
 
 ## Flags:
@@ -18,3 +18,6 @@ The -d flag deletes the compiled file. It can only be passed if the -r flag is p
 
 #### -c:
 The -c flag stops after it is translated into C. It does not compile it and only gives you the output as a C file.
+
+#### -d:
+Displays the version number of the C+ compiler.
