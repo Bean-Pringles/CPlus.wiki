@@ -21,3 +21,10 @@ The -c flag stops after it is translated into C. It does not compile it and only
 
 #### -v:
 Displays the version number of the C+ compiler.
+
+## Example:
+```Command
+cpx test.cpx -r -d
+```
+
+This compiles test.cpx, runs it, and then deletes it after it is finished. 
