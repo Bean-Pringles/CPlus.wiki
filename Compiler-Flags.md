@@ -1,6 +1,6 @@
 Compiler Flags
 
-You can run the C+ compiler through the cpc command.
+You can run the C+ compiler through the cpx command.
 
 The arguments are:
 
@@ -19,5 +19,5 @@ The -d flag deletes the compiled file. It can only be passed if the -r flag is p
 #### -c:
 The -c flag stops after it is translated into C. It does not compile it and only gives you the output as a C file.
 
-#### -d:
+#### -v:
 Displays the version number of the C+ compiler.
